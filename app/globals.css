@@ -1,0 +1,129 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  /* Mencegah seleksi teks yang tidak disengaja saat berinteraksi dengan tombol/grafik */
+  -webkit-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+  @apply bg-brand-background text-brand-text-primary;
+}
+
+@layer base {
+  *:focus-visible {
+    @apply outline-none ring-2 ring-brand-teal ring-offset-2;
+  }
+}
+
+@layer components {
+  /**
+   * STANDARISASI TOMBOL
+   */
+  .btn-interact {
+    @apply transition-all duration-200 active:scale-95 touch-manipulation select-none outline-none;
+  }
+
+  .btn-interact-lg {
+    @apply transition-all duration-200 active:scale-[0.98] touch-manipulation select-none outline-none;
+  }
+}
+
+/* --- RECHARTS FIX & INTERACTION --- */
+.recharts-wrapper,
+.recharts-surface,
+.recharts-wrapper *,
+.recharts-surface *,
+.recharts-sector,
+.recharts-rectangle {
+  outline: none !important;
+  box-shadow: none !important;
+  -webkit-tap-highlight-color: transparent;
+}
+
+path:focus {
+  outline: none !important;
+}
+
+.recharts-bar-rectangle path,
+.recharts-sector {
+  @apply transition-all duration-200;
+  cursor: pointer;
+}
+
+.recharts-bar-rectangle:hover path,
+.recharts-sector:hover {
+  filter: brightness(0.85);
+}
+
+.recharts-bar-rectangle:active path,
+.recharts-sector:active {
+  filter: brightness(0.7);
+  opacity: 0.9;
+}
+
+/* --- SCROLLBAR OPTIMIZATION (THE "LESS VISIBLE" LOOK) --- */
+@layer utilities {
+  /* Benar-benar sembunyi */
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  /* Custom Scrollbar: Sangat tipis & Minimalis untuk Sidebar */
+  .custom-scrollbar::-webkit-scrollbar {
+    width: 3px; /* Lebih tipis dari sebelumnya */
+    height: 3px;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    /* Menggunakan opasitas sangat rendah agar hampir tidak terlihat */
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 20px;
+    transition: background 0.3s ease;
+  }
+
+  /* Muncul sedikit lebih tegas saat di-hover agar user tetap tahu ada area scroll */
+  .custom-scrollbar:hover::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.2);
+  }
+
+  /* Untuk Firefox */
+  .custom-scrollbar {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(255, 255, 255, 0.05) transparent;
+  }
+}
+
+/* --- OTHER STYLING --- */
+
+/* Input autofill styling */
+input:-webkit-autofill {
+  -webkit-box-shadow: 0 0 0px 1000px #f9fafb inset;
+  -webkit-text-fill-color: #111827;
+  transition: background-color 5000s ease-in-out 0s;
+}
+
+/* Custom checkbox */
+input[type='checkbox']:checked {
+  background-color: #4a6f6d;
+  border-color: #4a6f6d;
+}
+
+/* Utility tambahan untuk efek kaca pada sidebar jika diperlukan */
+.glass-effect {
+  @apply backdrop-blur-md bg-white/10 border border-white/10;
+}
