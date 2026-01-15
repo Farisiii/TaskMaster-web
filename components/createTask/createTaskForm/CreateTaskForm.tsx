@@ -2,8 +2,6 @@
 import { ChevronRight } from 'lucide-react'
 import CalendarCustom from '@/components/ui/CalendarCustom'
 import TimePicker from '@/components/ui/TimePicker'
-
-// Sub-components
 import { FormLabel, FormSection } from './FormSection'
 import { TagSystem } from './TagSystem'
 import { PrioritySwitch } from './PrioritySwitch'

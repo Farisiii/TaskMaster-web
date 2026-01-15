@@ -45,8 +45,6 @@ export default function SignUpPage() {
         }
         description="Join an elite workspace designed for peak productivity and digital privacy."
       />
-
-      {/* RIGHT SIDE CONTENT */}
       <motion.div
         initial={{ opacity: 0, x: 20 }}
         animate={{ opacity: 1, x: 0 }}
@@ -54,8 +52,6 @@ export default function SignUpPage() {
       >
         <div className="w-full max-w-[480px] min-h-full flex flex-col px-6 py-10 lg:px-10 lg:py-14">
           <AuthHeader />
-
-          {/* Headline Section */}
           <div className="mb-10 mt-8">
             <h1 className="text-3xl md:text-4xl xl:text-5xl font-black text-brand-text-primary tracking-tighter italic uppercase leading-none">
               Create <span className="text-brand-teal">account</span>
@@ -92,8 +88,6 @@ export default function SignUpPage() {
                 hint="Use at least 8 strong characters"
               />
             </div>
-
-            {/* BUTTON: Optimized hover and active state */}
             <button
               type="submit"
               disabled={isLoading}
@@ -113,7 +107,6 @@ export default function SignUpPage() {
             </div>
           </form>
 
-          {/* Footer Section */}
           <footer className="mt-16 text-center pb-6 border-t border-brand-border pt-8">
             <p className="text-[10px] sm:text-xs md:text-sm font-black uppercase tracking-widest text-brand-text-muted leading-relaxed">
               Already in the system?{' '}

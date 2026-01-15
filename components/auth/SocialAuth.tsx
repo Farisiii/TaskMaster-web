@@ -4,7 +4,6 @@ import Image from 'next/image'
 export default function SocialAuth({ label }: { label: string }) {
   return (
     <div className="space-y-4 lg:space-y-5">
-      {/* Divider Section */}
       <div className="relative py-2">
         <div className="absolute inset-0 flex items-center">
           <div className="w-full border-t border-brand-border/60" />
@@ -13,15 +12,8 @@ export default function SocialAuth({ label }: { label: string }) {
           {label}
         </span>
       </div>
-
-      {/* Google Button: Optimized for Touch & Desktop */}
       <button
         type="button"
-        /* 1. lg:hover: Mengunci efek hover hanya di desktop.
-          2. active:scale-[0.97]: Feedback visual instan saat ditekan di HP.
-          3. transition-all duration-200: Animasi transisi yang lebih halus.
-          4. touch-manipulation: Menghilangkan delay klik di browser mobile.
-        */
         className="w-full flex items-center justify-center gap-3 lg:gap-4 px-6 py-4 bg-white border-2 border-brand-border rounded-[18px] lg:rounded-[20px] transition-all duration-200 font-black uppercase tracking-widest text-brand-text-primary shadow-sm lg:hover:bg-brand-background lg:hover:border-brand-teal/20 lg:hover:shadow-md active:scale-[0.97] active:bg-brand-background/50 text-[10px] lg:text-xs outline-none touch-manipulation select-none"
       >
         <div className="shrink-0 w-5 h-5 flex items-center justify-center">

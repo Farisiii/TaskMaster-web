@@ -3,7 +3,6 @@ import { TaskHeader } from './TaskHeader'
 import { TaskContent } from './TaskContent'
 import { TaskActions } from './TaskActions'
 
-// Shared Badge Component
 const UrgentBadge = () => (
   <div className="px-2.5 py-1 rounded-lg text-[8px] sm:text-[9px] font-black border flex items-center gap-1 transition-all bg-brand-state-danger/[0.05] text-brand-state-danger border-brand-state-danger uppercase tracking-wider">
     urgent

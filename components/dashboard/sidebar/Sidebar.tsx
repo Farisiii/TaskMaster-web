@@ -31,7 +31,6 @@ export default function Sidebar({
       />
 
       {/* Main Sidebar Panel */}
-      {/* PERUBAHAN: w-[280px] (mobile) -> sm:w-[320px] (tablet) -> lg:w-[350px] (desktop) */}
       <aside
         className={`fixed inset-y-0 left-0 z-[70] flex flex-col w-[280px] sm:w-[320px] lg:w-[350px] bg-brand-teal h-full p-5 sm:p-7 lg:p-8 text-white border-r border-white/5 transition-transform duration-500 ease-in-out shadow-2xl ${
           isOpen ? 'translate-x-0' : '-translate-x-full'

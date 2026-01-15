@@ -20,7 +20,7 @@ export default function AuthRequiredModal({ isOpen, onClose }: any) {
             </h2>
           </div>
 
-          {/* Close Button: Optimized for touch */}
+          {/* Close Button */}
           <button
             onClick={onClose}
             className="p-3 -mr-2 lg:p-2 border border-brand-border rounded-xl active:scale-90 transition-all text-brand-state-danger lg:hover:bg-brand-state-danger/5 touch-manipulation outline-none"
@@ -41,7 +41,7 @@ export default function AuthRequiredModal({ isOpen, onClose }: any) {
 
         {/* NAVIGATION ACTIONS */}
         <div className="flex flex-col gap-3">
-          {/* Sign In: Primary Action */}
+          {/* Sign In */}
           <button
             onClick={() => router.push('/login')}
             className="w-full bg-brand-teal text-brand-lime py-4 rounded-2xl font-black uppercase tracking-widest text-[10px] sm:text-[11px] shadow-xl shadow-brand-teal/20 active:scale-[0.97] transition-all touch-manipulation lg:hover:brightness-110"
@@ -49,7 +49,7 @@ export default function AuthRequiredModal({ isOpen, onClose }: any) {
             Sign Into TaskMaster
           </button>
 
-          {/* Create Account: Secondary Action */}
+          {/* Create Account */}
           <button
             onClick={() => router.push('/signup')}
             className="w-full bg-white text-brand-text-primary border-2 border-brand-border py-4 rounded-2xl font-black uppercase tracking-widest text-[10px] sm:text-[11px] active:bg-brand-background active:scale-[0.97] transition-all touch-manipulation lg:hover:border-brand-teal/30"
@@ -57,8 +57,6 @@ export default function AuthRequiredModal({ isOpen, onClose }: any) {
             Create Account
           </button>
         </div>
-
-        {/* Optional: Dismiss Link for mobile comfort */}
         <button
           onClick={onClose}
           className="mt-6 text-[9px] font-black uppercase tracking-[0.2em] text-center text-brand-state-danger transition-colors"

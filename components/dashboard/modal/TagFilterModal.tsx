@@ -6,7 +6,7 @@ import { X, Filter, Hash } from 'lucide-react'
 export default function TagFilterModal({
   isOpen,
   onClose,
-  allTags, // Masukkan allUniqueTags di sini
+  allTags,
   selectedTags,
   onApply,
 }: any) {
@@ -43,7 +43,7 @@ export default function TagFilterModal({
           </button>
         </div>
 
-        {/* CONTENT AREA: Dynamic Flex Layout */}
+        {/* CONTENT AREA */}
         <div className="py-2">
           {allTags && allTags.length > 0 ? (
             <div className="flex flex-wrap gap-2.5 max-h-[40vh] overflow-y-auto no-scrollbar pr-2">

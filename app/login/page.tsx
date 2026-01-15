@@ -33,8 +33,6 @@ export default function LoginPage() {
   return (
     <div className="h-screen w-full bg-brand-background flex flex-col lg:flex-row overflow-hidden font-sans">
       <MobileHeader />
-
-      {/* Hero section otomatis tersembunyi/menyesuaikan di MobileHeader */}
       <AuthHero
         imageSrc="/images/login-illustration.webp"
         title={
@@ -81,8 +79,6 @@ export default function LoginPage() {
               showForgot={true}
               forgotHref="/forgot"
             />
-
-            {/* BUTTON: Optimized hover & active state */}
             <button
               type="submit"
               disabled={isLoading}
@@ -102,7 +98,6 @@ export default function LoginPage() {
             </div>
           </form>
 
-          {/* FOOTER: Touch-optimized Link */}
           <footer className="mt-16 text-center pb-6 border-t border-brand-border pt-8">
             <p className="text-[10px] sm:text-xs md:text-sm font-black uppercase tracking-widest text-brand-text-muted leading-relaxed">
               New to the system?{' '}

@@ -21,7 +21,7 @@ export default function DeleteTaskModal({
               Final Check?
             </h3>
           </div>
-          {/* Close Button - Optimized Touch Area */}
+          {/* Close Button */}
           <button
             onClick={onClose}
             className="p-3 lg:p-2 lg:hover:bg-brand-background rounded-xl border border-brand-border transition-all active:scale-90 touch-manipulation outline-none"
@@ -47,7 +47,7 @@ export default function DeleteTaskModal({
           </span>
         </p>
 
-        {/* ACTION BUTTONS: Flex-col on mobile, Flex-row on desktop */}
+        {/* ACTION BUTTONS */}
         <div className="flex flex-col sm:flex-row gap-3">
           {/* Abort Button */}
           <button
@@ -57,7 +57,7 @@ export default function DeleteTaskModal({
             Abort
           </button>
 
-          {/* Confirm Button: Lebih lebar sedikit untuk fokus visual */}
+          {/* Confirm Button */}
           <button
             onClick={onConfirm}
             className="flex-[1.5] order-1 sm:order-2 py-4 rounded-2xl bg-brand-state-danger text-[10px] lg:text-[11px] font-black uppercase tracking-widest text-white shadow-xl shadow-brand-state-danger/20 active:scale-[0.97] transition-all touch-manipulation outline-none lg:hover:brightness-110"

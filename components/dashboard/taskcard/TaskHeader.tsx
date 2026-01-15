@@ -51,7 +51,7 @@ export const TaskHeader = ({
         </span>
       </div>
 
-      {/* Urgent Badge - Pojok Kanan Mobile */}
+      {/* Urgent Badge */}
       {!isCompleted && isUrgent && (
         <div className="sm:hidden">
           <UrgentBadge />

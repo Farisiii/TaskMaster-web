@@ -17,7 +17,6 @@ export default function CreateTaskModal({
   return (
     <Modal isOpen={isOpen} onClose={onClose} maxWidth="max-w-5xl">
       <div className="flex flex-col h-[85vh] md:h-[80vh] font-sans pt-2">
-        {/* HEADER: Tombol X di dalam grid header */}
         <div className="sticky top-0 z-10 bg-white flex items-center justify-between pb-6 border-b border-brand-border shrink-0 px-1">
           <div className="flex items-center gap-4">
             <div className="w-10 h-10 md:w-14 md:h-14 rounded-2xl bg-brand-teal text-brand-lime flex items-center justify-center shadow-lg shrink-0">

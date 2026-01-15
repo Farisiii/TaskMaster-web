@@ -39,9 +39,6 @@ export default function AuthInput({
           placeholder={placeholder}
           value={value}
           onChange={(e) => onChange(e.target.value)}
-          /* Penting: text-base (16px) pada mobile mencegah iOS melakukan auto-zoom 
-            yang sering merusak desain layout saat input fokus.
-          */
           className={`w-full px-5 py-4 xl:py-5 bg-brand-background border-2 rounded-[18px] lg:rounded-[20px] outline-none transition-all text-base md:text-base font-bold text-brand-text-primary placeholder:text-brand-text-muted/40 appearance-none tap-highlight-transparent ${
             error
               ? 'border-brand-state-danger bg-red-50'
@@ -53,7 +50,6 @@ export default function AuthInput({
           <button
             type="button"
             onClick={() => setShow(!show)}
-            /* Memperbesar touch target (p-3) agar mudah ditekan di HP */
             className="absolute right-2 top-1/2 -translate-y-1/2 text-brand-text-muted lg:hover:text-brand-teal active:scale-90 p-3 transition-all touch-manipulation outline-none"
           >
             {show ? (

@@ -4,7 +4,7 @@ interface ModalProps {
   isOpen: boolean
   onClose: () => void
   children: React.ReactNode
-  maxWidth?: string // Tambahkan ini: md, lg, xl, 4xl, 5xl, dll.
+  maxWidth?: string
 }
 
 export default function Modal({

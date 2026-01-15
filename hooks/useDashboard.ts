@@ -12,8 +12,6 @@ export function useDashboard() {
   const [activeCategory, setActiveCategory] = useState('ALL')
   const [selectedTags, setSelectedTags] = useState<string[]>([])
   const [searchQuery, setSearchQuery] = useState('')
-
-  // UI States
   const [isSidebarOpen, setIsSidebarOpen] = useState(false)
   const [isFilterOpen, setIsFilterOpen] = useState(false)
   const [isCreateModalOpen, setIsCreateModalOpen] = useState(false)
@@ -36,7 +34,6 @@ export function useDashboard() {
   const handleCreateAction = () => {
     if (!isLoggedIn) return setIsAuthModalOpen(true)
     setIsEditingTask(false)
-    // Pastikan path sesuai dengan nama folder app/dashboard/createTaskMobile
     window.innerWidth <= 768
       ? router.push('/dashboard/createTaskMobile')
       : setIsCreateModalOpen(true)

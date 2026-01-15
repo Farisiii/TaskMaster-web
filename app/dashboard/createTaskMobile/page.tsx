@@ -1,6 +1,6 @@
 'use client'
 import { useRouter, useSearchParams } from 'next/navigation'
-import { ChevronLeft, Sparkles } from 'lucide-react'
+import { ChevronLeft } from 'lucide-react'
 import CreateTaskForm from '@/components/createTask/createTaskForm/CreateTaskForm'
 
 export default function CreateTaskFullPage() {
@@ -10,7 +10,7 @@ export default function CreateTaskFullPage() {
 
   return (
     <div className="h-screen w-full bg-brand-background flex flex-col font-sans text-brand-text-primary overflow-hidden">
-      {/* HEADER: Fixed Height & Z-Index */}
+      {/* HEADER*/}
       <header className="h-[80px] w-full shrink-0 bg-brand-background/80 backdrop-blur-xl border-b border-brand-border/50 z-50">
         <div className="max-w-[1400px] mx-auto h-full px-6 flex items-center justify-between">
           {/* LEFT: Return Button */}
@@ -36,7 +36,7 @@ export default function CreateTaskFullPage() {
         </div>
       </header>
 
-      {/* SCROLLABLE AREA: Area ini yang akan menghandle scroll penuh */}
+      {/* SCROLLABLE AREA */}
       <main className="flex-1 overflow-y-auto no-scrollbar scroll-smooth">
         <div className="max-w-[1400px] mx-auto w-full">
           <div className="grid grid-cols-1 gap-8 items-start">

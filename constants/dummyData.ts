@@ -1,5 +1,4 @@
 export const DUMMY_DATA = {
-  // Informasi Utama Pengguna
   user: {
     id: 'user_01',
     name: 'John Doe',
@@ -8,7 +7,6 @@ export const DUMMY_DATA = {
     email: 'john.doe@taskmaster.com',
   },
 
-  // Di file constants/dummyData.ts
   stats: {
     totalPerformance: 82,
     summary: {
@@ -16,7 +14,6 @@ export const DUMMY_DATA = {
       active: 84,
       missed: 32,
     },
-    // Data Mingguan murni jumlah tugas
     weeklyAnalysis: [
       { name: 'Monday', completed: 45, missed: 5 },
       { name: 'Tuesday', completed: 52, missed: 2 },
@@ -28,7 +25,6 @@ export const DUMMY_DATA = {
     ],
   },
 
-  // Daftar Tugas (Tasks)
   tasks: [
     {
       id: 'task_01',

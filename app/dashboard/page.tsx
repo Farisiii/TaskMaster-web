@@ -81,8 +81,6 @@ export default function DashboardPage() {
             )}
           </div>
         </div>
-
-        {/* FAB MOBILE */}
         {!state.isFilterOpen &&
           !state.isCreateModalOpen &&
           !state.isAuthModalOpen && (

@@ -47,8 +47,6 @@ export default function AuthHero({
           {description}
         </p>
       </div>
-
-      {/* Decorative Neon Line */}
       <div className="absolute bottom-0 left-0 w-full h-1.5 bg-brand-lime shadow-[0_0_20px_rgba(180,255,61,0.5)]" />
     </motion.div>
   )

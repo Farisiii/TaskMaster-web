@@ -7,7 +7,6 @@ export default function TimePicker() {
   const [period, setPeriod] = useState<'AM' | 'PM'>('AM')
 
   const handleHourChange = (val: string) => {
-    // Menghapus karakter non-angka
     const cleanVal = val.replace(/\D/g, '')
     const num = parseInt(cleanVal)
     if (cleanVal === '' || (num >= 0 && num <= 12)) {
@@ -34,7 +33,6 @@ export default function TimePicker() {
           value={hour}
           onChange={(e) => handleHourChange(e.target.value)}
           onBlur={() => setHour(hour.padStart(2, '0'))}
-          /* text-base (16px) sangat krusial di mobile untuk mencegah auto-zoom iOS */
           className="w-10 sm:w-12 bg-transparent text-center font-black text-brand-teal text-base sm:text-xl outline-none appearance-none touch-manipulation"
           placeholder="00"
         />

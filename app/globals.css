@@ -68,9 +68,8 @@ path:focus {
   opacity: 0.9;
 }
 
-/* --- SCROLLBAR OPTIMIZATION (THE "LESS VISIBLE" LOOK) --- */
+/* --- SCROLLBAR OPTIMIZATION --- */
 @layer utilities {
-  /* Benar-benar sembunyi */
   .no-scrollbar::-webkit-scrollbar {
     display: none;
   }
@@ -79,9 +78,9 @@ path:focus {
     scrollbar-width: none;
   }
 
-  /* Custom Scrollbar: Sangat tipis & Minimalis untuk Sidebar */
+  /* Custom Scrollbar */
   .custom-scrollbar::-webkit-scrollbar {
-    width: 3px; /* Lebih tipis dari sebelumnya */
+    width: 3px;
     height: 3px;
   }
 
@@ -90,18 +89,15 @@ path:focus {
   }
 
   .custom-scrollbar::-webkit-scrollbar-thumb {
-    /* Menggunakan opasitas sangat rendah agar hampir tidak terlihat */
     background: rgba(255, 255, 255, 0.05);
     border-radius: 20px;
     transition: background 0.3s ease;
   }
 
-  /* Muncul sedikit lebih tegas saat di-hover agar user tetap tahu ada area scroll */
   .custom-scrollbar:hover::-webkit-scrollbar-thumb {
     background: rgba(255, 255, 255, 0.2);
   }
 
-  /* Untuk Firefox */
   .custom-scrollbar {
     scrollbar-width: thin;
     scrollbar-color: rgba(255, 255, 255, 0.05) transparent;
@@ -123,7 +119,6 @@ input[type='checkbox']:checked {
   border-color: #4a6f6d;
 }
 
-/* Utility tambahan untuk efek kaca pada sidebar jika diperlukan */
 .glass-effect {
   @apply backdrop-blur-md bg-white/10 border border-white/10;
 }

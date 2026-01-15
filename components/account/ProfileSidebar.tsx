@@ -56,7 +56,7 @@ export const ProfileSidebar = ({
           </div>
         </div>
 
-        {/* INFO SECTION: Sekarang Interaktif */}
+        {/* INFO SECTION */}
         <div className="w-full min-w-0 mb-8 space-y-1">
           <h2 className="text-lg sm:text-xl lg:text-2xl xl:text-3xl font-black italic mb-1 truncate px-2 text-brand-text-primary group-hover/text:text-brand-teal transition-colors">
             {userData.name}
@@ -67,7 +67,7 @@ export const ProfileSidebar = ({
           </p>
         </div>
 
-        {/* SIGN OUT: Dibuat Lebih Kontras (Solid Style) */}
+        {/* SIGN OUT */}
         <button className="w-full sm:w-2/3 lg:w-full py-4 bg-brand-state-danger text-white rounded-[18px] sm:rounded-[20px] font-black uppercase text-[10px] lg:text-xs tracking-[0.2em] shadow-lg shadow-brand-state-danger/20 active:scale-[0.96] lg:hover:brightness-110 transition-all duration-200 flex items-center justify-center gap-2">
           <LogOut size={16} /> Sign Out Account
         </button>
